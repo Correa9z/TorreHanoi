@@ -6,7 +6,6 @@
 |---------|-------------|
 | `INFORME_Torre_de_Hanoi.md` | Informe con la solución del problema: justificación, técnica de conteo e inducción |
 | `torre_hanoi.py` | Programa en Python con función recursiva T(n) y visualización gráfica |
-| `requirements.txt` | Dependencias (tkinter viene con Python) |
 
 ## Requisitos
 
@@ -18,7 +17,6 @@
 ## Ejecución
 
 ```bash
-cd Matematicas
 python torre_hanoi.py
 ```
 
